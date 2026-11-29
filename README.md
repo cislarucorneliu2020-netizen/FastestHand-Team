@@ -66,16 +66,8 @@ The current prototype is designed to be played using a mouse. Keyboard controls 
 4. Choose 2–4 players and customize their names and characters.
 5. Start the game and take turns playing.
 
-### Mouse Controls
 
-- **Left Click** – Select options, buttons and targets.
-- **Draw Card** – Draw a random card at the beginning of your turn.
-- **Drag & Drop** – Drag bullets from the tray into the revolver slots.
-- **SHOOT** – Fire at the selected opponent.
-- **SKIP** – Skip your turn and charge your character's ability.
-- **ULTIMATE** – Activate your character's special ability when charged.
-
-## Links
+## Links for game
 
 - [View the Prototype](Prototype/index.html)
 - [Watch Gameplay Demonstration](Prototype/family-shot-gameplay.mp4)
