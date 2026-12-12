@@ -1,17 +1,19 @@
-## Latest Prototype Demonstration
+## Family Shot – Second Prototype still in process
 
-This video presents the latest development progress of Family Shot.
-
-### Features Demonstrated
+### Implemented Features
 - Main Menu interface.
-- Local Game and Online Multiplayer options.
-- Create and Join lobby system.
-- Lobby creation and room code.
-- Player connection interface.
-- Player name and character selection.
+- Player and character selection.
+- Create and Join game options.
+- Lobby system.
+- Gameplay interface and core mechanics.
+- Interactive buttons and player actions.
 
-### Video Evidence
+### Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Visual Studio Code
 
-[Watch the Latest Prototype Demonstration](20261209-2200-00.2862523.mp4)
-
-The video demonstrates the current prototype interface and the progress made during development.
+### Development Status
+The VS Code prototype represents the initial development stage of Family Shot. The project is planned to continue with further improvements and development in Unity.
+The original prototype is preserved in this repository as part of the game's development progress.
